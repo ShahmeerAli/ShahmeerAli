@@ -195,6 +195,9 @@ card("pixelfit", "live", "PixelFit",
 card("mosaic-rush", "live", "Mosaic Rush",
      "Restore old mosaics by sending polish carriers around a conveyor. Procedural symmetric levels, every one verified solvable.",
      ["Godot", "Android", "Pixels Pushed"])
+card("shojicut", "live", "Shojicut",
+     "A 2D ink-and-paper ninja platformer: slice through shoji walls, outwit ink warriors, and escape through the shortcuts you carved.",
+     ["Godot", "Platformer", "Android", "Pixels Pushed"])
 
 card("quizkai", "app", "QuizKai",
      "Real-time, head-to-head anime quiz battles. Server-side scoring, matchmaking in under 8 seconds, leaderboards.",
@@ -242,7 +245,4 @@ card("sky-convoy", "game", "Sky Convoy",
 card("balloon-bounty", "game", "Balloon Bounty",
      "Pop the right balloons so their prizes bounce, roll and drop into the buckets. Delivery, not destruction.",
      ["Godot", "Physics", "Android"], arrow=False)
-card("shojicut", "game", "Shojicut",
-     "A 2D ink-and-paper ninja platformer: slice through shoji walls, outwit ink warriors, and escape through the shortcuts you carved.",
-     ["Godot", "GDScript", "Platformer", "Android"], arrow=False)
 print("ok")
