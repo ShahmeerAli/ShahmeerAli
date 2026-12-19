@@ -139,7 +139,7 @@ STATUS = {
     "wip": ("IN THE WORKSHOP", MIST),
     "game": ("GAME  ·  IN THE WORKSHOP", MIST),
     "app": ("APP  ·  IN THE WORKSHOP", MIST),
-    "fyp": ("FINAL YEAR PROJECT  ·  TEAM OF 3", MIST),
+    "fyp": ("OPEN SOURCE  ·  FINAL YEAR PROJECT  ·  TEAM OF 3", ICE),
 }
 
 
@@ -228,7 +228,7 @@ card("roomvellum", "app", "RoomVellum",
 
 card("zarailink", "fyp", "ZaraiLink",
      "Farming app for growers in Pakistan: on-device crop disease detection, soil analysis, a marketplace, and voice commands in Urdu and Punjabi.",
-     ["Flutter", "TFLite", "Whisper", "Supabase"], arrow=False)
+     ["Flutter", "TFLite", "Whisper", "Supabase"])
 card("medup", "app", "MedUp",
      "Head-to-head medical quiz battles. Live matchmaking, rankings and friends, wrapped in a clinical, ECG-inspired interface.",
      ["Flutter", "Riverpod", "Firebase", "Socket.IO"], arrow=False)

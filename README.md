@@ -33,40 +33,40 @@ I work mostly in **Flutter**, sometimes **Kotlin**. Lately I build agents with *
 
 ### In the workshop
 
-<sub>Not released yet. Four apps and six games, built one at a time.</sub>
+<sub>Not released yet. Three apps and six games, built one at a time.</sub>
 
 <p>
-  <img src="./assets/cards/zarailink.svg" width="49%" alt="ZaraiLink: farming app with crop disease detection and Urdu/Punjabi voice. Final year project."/>
   <img src="./assets/cards/roomvellum.svg" width="49%" alt="RoomVellum: move-in and move-out room condition records for renters and owners. App in development."/>
-</p>
-<p>
   <img src="./assets/cards/quizkai.svg" width="49%" alt="QuizKai: real-time anime quiz battles. App in development."/>
+</p>
+<p>
   <img src="./assets/cards/medup.svg" width="49%" alt="MedUp: head-to-head medical quiz battles. App in development."/>
-</p>
-<p>
   <img src="./assets/cards/zero-hour.svg" width="49%" alt="Zero Hour: party deduction game for 4 to 10 phones. In development."/>
+</p>
+<p>
   <img src="./assets/cards/gizmorun.svg" width="49%" alt="GizmoRun: physics puzzle game with 112 levels. In development."/>
-</p>
-<p>
   <img src="./assets/cards/bladespan.svg" width="49%" alt="Bladespan: sword arena where your blade is your health. In development."/>
-  <img src="./assets/cards/sky-convoy.svg" width="49%" alt="Sky Convoy: car convoy racing on sky tracks. In development."/>
 </p>
 <p>
+  <img src="./assets/cards/sky-convoy.svg" width="49%" alt="Sky Convoy: car convoy racing on sky tracks. In development."/>
   <img src="./assets/cards/balloon-bounty.svg" width="49%" alt="Balloon Bounty: pop balloons to deliver prizes. In development."/>
+</p>
+<p>
   <img src="./assets/cards/quack-rapids.svg" width="49%" alt="Quack Rapids: kids' river adventure. In development."/>
 </p>
 
 ### Open source
 
 <p>
+  <a href="https://github.com/saifullah-exe/zarailink-app-public"><img src="./assets/cards/zarailink.svg" width="49%" alt="ZaraiLink: farming app with crop disease detection and Urdu/Punjabi voice. Final year project."/></a>
   <a href="https://github.com/ShahmeerAli/VoiceLegder"><img src="./assets/cards/voiceledger.svg" width="49%" alt="VoiceLedger: voice-first ledger for small shops."/></a>
+</p>
+<p>
   <a href="https://github.com/ShahmeerAli/Humsafar_App"><img src="./assets/cards/humsafar.svg" width="49%" alt="Humsafar: matrimonial app with face liveness and payments."/></a>
-</p>
-<p>
   <a href="https://github.com/ShahmeerAli/AI-Support-Ticket-Agent"><img src="./assets/cards/support-agent.svg" width="49%" alt="AI Support Ticket Agent: LangGraph agent that escalates when unsure."/></a>
-  <a href="https://github.com/ShahmeerAli/DeCentralized-Chatbot"><img src="./assets/cards/decentralized-chatbot.svg" width="49%" alt="DeCentralized Chatbot: agents that debate and cite evidence through MCP."/></a>
 </p>
 <p>
+  <a href="https://github.com/ShahmeerAli/DeCentralized-Chatbot"><img src="./assets/cards/decentralized-chatbot.svg" width="49%" alt="DeCentralized Chatbot: agents that debate and cite evidence through MCP."/></a>
   <a href="https://github.com/ShahmeerAli/Animation-Turf"><img src="./assets/cards/animation-turf.svg" width="49%" alt="Animation Turf: motion-heavy agent-select screen in Flutter."/></a>
 </p>
 
