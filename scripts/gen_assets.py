@@ -218,9 +218,13 @@ card("animation-turf", "oss", "Animation Turf",
      "An agent-select screen built for motion: Lottie splash, a fluid PageView slider and gradient themes that shift per character.",
      ["Flutter", "Lottie", "Animations"])
 
-card("voiceledger", "app", "VoiceLedger",
+card("voiceledger", "oss", "VoiceLedger",
      "Shopkeepers say a sale out loud and it becomes a ledger entry with one tap. Sales, expenses and who owes what, in many languages.",
-     ["Flutter", "Riverpod", "Drift", "Speech-to-text"], arrow=False)
+     ["Flutter", "Riverpod", "Drift", "Speech-to-text"])
+
+card("roomvellum", "app", "RoomVellum",
+     "Room condition records for renters and owners. Photograph each view at move-in, retake it at move-out, and settle damage side by side.",
+     ["Flutter", "Riverpod", "Firebase", "Cloudinary"], arrow=False)
 
 card("zarailink", "fyp", "ZaraiLink",
      "Farming app for growers in Pakistan: on-device crop disease detection, soil analysis, a marketplace, and voice commands in Urdu and Punjabi.",

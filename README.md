@@ -37,7 +37,7 @@ I work mostly in **Flutter**, sometimes **Kotlin**. Lately I build agents with *
 
 <p>
   <img src="./assets/cards/zarailink.svg" width="49%" alt="ZaraiLink: farming app with crop disease detection and Urdu/Punjabi voice. Final year project."/>
-  <img src="./assets/cards/voiceledger.svg" width="49%" alt="VoiceLedger: voice-first ledger for small shops. App in development."/>
+  <img src="./assets/cards/roomvellum.svg" width="49%" alt="RoomVellum: move-in and move-out room condition records for renters and owners. App in development."/>
 </p>
 <p>
   <img src="./assets/cards/quizkai.svg" width="49%" alt="QuizKai: real-time anime quiz battles. App in development."/>
@@ -59,11 +59,14 @@ I work mostly in **Flutter**, sometimes **Kotlin**. Lately I build agents with *
 ### Open source
 
 <p>
+  <a href="https://github.com/ShahmeerAli/VoiceLegder"><img src="./assets/cards/voiceledger.svg" width="49%" alt="VoiceLedger: voice-first ledger for small shops."/></a>
   <a href="https://github.com/ShahmeerAli/Humsafar_App"><img src="./assets/cards/humsafar.svg" width="49%" alt="Humsafar: matrimonial app with face liveness and payments."/></a>
-  <a href="https://github.com/ShahmeerAli/AI-Support-Ticket-Agent"><img src="./assets/cards/support-agent.svg" width="49%" alt="AI Support Ticket Agent: LangGraph agent that escalates when unsure."/></a>
 </p>
 <p>
+  <a href="https://github.com/ShahmeerAli/AI-Support-Ticket-Agent"><img src="./assets/cards/support-agent.svg" width="49%" alt="AI Support Ticket Agent: LangGraph agent that escalates when unsure."/></a>
   <a href="https://github.com/ShahmeerAli/DeCentralized-Chatbot"><img src="./assets/cards/decentralized-chatbot.svg" width="49%" alt="DeCentralized Chatbot: agents that debate and cite evidence through MCP."/></a>
+</p>
+<p>
   <a href="https://github.com/ShahmeerAli/Animation-Turf"><img src="./assets/cards/animation-turf.svg" width="49%" alt="Animation Turf: motion-heavy agent-select screen in Flutter."/></a>
 </p>
 
